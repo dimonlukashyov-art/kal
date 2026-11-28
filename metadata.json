@@ -1,0 +1,6 @@
+{
+  "name": "RP Guard — Mini App & Админ-панель",
+  "description": "Telegram Mini App, исправленный бот с перехватом событий Iris Chat Manager, антифрод мутов и двухуровневая админ-панель для РП-сообщества.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
